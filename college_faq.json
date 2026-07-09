@@ -1,0 +1,58 @@
+[
+  {
+    "question": "What is the college name?",
+    "answer": "The college name is XYZ."
+  },
+  {
+    "question": "What are the college timings?",
+    "answer": "The college timings are 9:00 AM to 4:00 PM."
+  },
+  {
+    "question": "When does the college start?",
+    "answer": "The college starts at 9:00 AM."
+  },
+  {
+    "question": "When does the college end?",
+    "answer": "The college ends at 4:00 PM."
+  },
+  {
+    "question": "What courses are offered in the college?",
+    "answer": "The college offers CSE, CSE AIML, ECE, EEE, Civil, and Mechanical Engineering."
+  },
+  {
+    "question": "Does the college offer CSE?",
+    "answer": "Yes, the college offers CSE."
+  },
+  {
+    "question": "Does the college offer CSE AIML?",
+    "answer": "Yes, the college offers CSE AIML."
+  },
+  {
+    "question": "Does the college offer ECE?",
+    "answer": "Yes, the college offers ECE."
+  },
+  {
+    "question": "Does the college offer EEE?",
+    "answer": "Yes, the college offers EEE."
+  },
+  {
+    "question": "Does the college offer Civil Engineering?",
+    "answer": "Yes, the college offers Civil Engineering."
+  },
+  {
+    "question": "Does the college offer Mechanical Engineering?",
+    "answer": "Yes, the college offers Mechanical Engineering."
+  },
+  {
+    "question": "What is the fee structure?",
+    "answer": "The fee depends on the course you choose."
+  },
+  {
+    "question": "Is the fee the same for all courses?",
+    "answer": "No, the fee depends on the selected course."
+  },
+  {
+    "question": "How much is the fee for CSE?",
+    "answer": "The fee depends on the course. Please contact the college administration for exact details."
+  }
+]
